@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Media Ad Muter (Title Based)",
+  "version": "1.1",
+  "description": "Mute ads based on tab title (Spotify + YouTube Music)",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
